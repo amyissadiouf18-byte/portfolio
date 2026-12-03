@@ -1,13 +1,10 @@
 import { projects, type ProjectStatus } from "@/data/portfolio";
 
-const statusStyles: Record<ProjectStatus, { label: string; className: string }> = {
+
+  const statusStyles: Record<ProjectStatus, { label: string; className: string }> = {
   stage: {
     label: "Stage",
     className: "bg-amber-50 text-amber-700 border border-amber-200",
-  },
-   pro: {
-    label: "Projet professionnel",
-    className: "bg-[#EAF2FF] text-[#2457A6] border border-[#C5D8F5]",
   },
   perso: {
     label: "Projet personnel",
@@ -16,6 +13,10 @@ const statusStyles: Record<ProjectStatus, { label: string; className: string }> 
   test: {
     label: "Projet personnel",
     className: "bg-[#F7F6F2] text-[#6B6860] border border-[#E8E6DF]",
+  },
+  pro: {
+    label: "Projet professionnel",
+    className: "bg-[#EAF2FF] text-[#2457A6] border border-[#C5D8F5]",
   },
 };
 

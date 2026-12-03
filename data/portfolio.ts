@@ -31,7 +31,7 @@ export const skills = [
   },
 ];
 
-export type ProjectStatus = "stage" | "perso" | "Professionnel" | "test";
+export type ProjectStatus = "stage" | "perso" | "test" | "pro";
 
 export const projects = [
   {
